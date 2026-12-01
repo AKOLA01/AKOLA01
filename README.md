@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# 👋 Hi, I'm Abdullah Kola (AKOLA)<br><br>### Aspiring Data Analyst | Business Intelligence Enthusiast | CSE Student<br><br>I'm a Computer Science Engineering student passionate about transforming raw data into meaningful insights and building data-driven solutions.<br><br>I enjoy working with data analytics, visualization, and AI-powered applications. I'm continuously learning and building practical projects to strengthen my technical and analytical skills.<br><br>---<br><br>### 🚀 About Me<br><br>- 🎓 Computer Science Engineering Student<br>- 📊 Interested in Data Analytics & Business Intelligence<br>- 💡 Exploring AI-powered data solutions<br>- 📈 Building interactive dashboards and analytical projects<br>- 🌱 Continuously learning Python, SQL, Power BI and data technologies<br>- 🎯 Aspiring Data Analyst / Business Intelligence Analyst<br><br>---<br><br>### 🛠️ Technical Skills<br><br>**Data Analytics & Visualization**<br>- Microsoft Excel<br>- Power BI<br>- DAX<br>- Data Cleaning & Data Visualization<br><br>**Programming & Development**<br>- Python<br>- SQL<br>- JavaScript<br>- Flutter<br><br>**Tools & Technologies**<br>- Git & GitHub<br>- VS Code<br>- MongoDB<br>- Django<br>- Node.js<br><br>---<br><br>### 📂 Featured Projects<br><br>**1. AI-Powered Customer Review Intelligence**<br>- Developed an AI-powered customer review analysis project.<br>- Performed sentiment analysis on 42,369 customer reviews.<br>- Categorized customer complaints to identify key issues.<br>- Used Python and Power BI for analysis and visualization.<br><br>**2. StellarMart Retail Sales Analysis**<br>- Analyzed retail sales data to identify business trends.<br>- Created interactive dashboards using Power BI and Excel.<br>- Evaluated revenue, sales performance, and customer behavior.<br><br>**3. Global Firepower Analysis Dashboard**<br>- Built an interactive Power BI dashboard using global military data.<br>- Explored military strength, defense capabilities, and country comparisons.<br>- Created a separate health dashboard for additional country-level insights.<br><br>**4. EMBER – Final Year Project**<br>- AI-Driven Mobile System for Smart Vaping and Smoking Addiction Monitoring and Reduction.<br>- Exploring AI-driven monitoring and intelligent mobile application development.<br><br>---<br><br>### 📊 GitHub Statistics<br><br>![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AKOLA01&show_icons=true&theme=tokyonight&hide_border=true)<br><br>![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AKOLA01&layout=compact&theme=tokyonight&hide_border=true)<br><br>---<br><br>### 🤝 Connect With Me<br><br>- 💼 LinkedIn: https://linkedin.com/in/abdullah-kola-3a3078380<br>- 🐙 GitHub: https://github.com/AKOLA01<br>- 📧 Email: kolaabdullah01@gmail.com<br><br>---<br><br>⭐ *Turning data into insights, and ideas into solutions.*
 
-<!--
-**AKOLA01/AKOLA01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/abdullah-kola-3a3078380/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kolaabdullah01@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AKOLA01&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=AKOLA01&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AKOLA01&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=AKOLA01&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
