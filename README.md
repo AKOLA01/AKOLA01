@@ -143,28 +143,32 @@ I'm a final-year **Computer Science Engineering** student at **Mangalore Institu
 </details>
 
 <details>
-<summary><b>📣 Marketing Attribution & ROI</b></summary>
+<summary><b>🏦 Advance Bank Term Deposit Analysis & Prediction</b></summary>
 
 <br>
 
-- Built on the Olist Brazilian e-commerce dataset
-- Analyzes channel performance and return on marketing spend
-- Repository: `revenue-intelligence`
+- Built a Logistic Regression workflow for bank term-deposit subscription prediction
+- Uses stratified evaluation, preprocessing pipelines and class-aware training
+- Excludes post-call duration by default to reduce target leakage
 
-`Power BI` `DAX` `Marketing Analytics`
+Repository: [Advance-Bank-Term-Deposit](https://github.com/AKOLA01/Advance-Bank-Term-Deposit)
+
+`Python` `Pandas` `scikit-learn`
 
 </details>
 
 <details>
-<summary><b>🏬 StellarMart Retail Sales Analysis</b></summary>
+<summary><b>📞 Bank Marketing Inspection</b></summary>
 
 <br>
 
-- Analyzed retail sales data to identify business trends
-- Created interactive dashboards using Power BI and Excel
-- Evaluated revenue, sales performance and customer behavior
+- Explored 41,188 bank marketing records across 21 columns
+- Examined customer demographics, campaign contacts and term-deposit outcomes
+- Documented the dataset workflow and reproducible notebook setup
 
-`Power BI` `Excel`
+Repository: [Bank-Marketing-Inspection](https://github.com/AKOLA01/Bank-Marketing-Inspection)
+
+`Python` `Pandas` `Seaborn`
 
 </details>
 
